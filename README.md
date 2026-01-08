@@ -24,3 +24,7 @@ Simply open `index.html` in your web browser. No build step or server installati
 2. **Manage**: Use the checkboxes to mark tasks as done.
 3. **Edit/Delete**: Use the action buttons on the right side of each task card.
 4. **Notifications**: Click the "Enable Notifications" button in the header to receive alerts for due tasks.
+
+## Author
+
+- [My Portfolio](https://sahilsharmablogs.in/)
